@@ -1,0 +1,12 @@
+# Laskins calculator examples
+
+Small, readable JavaScript examples for the everyday maths behind Laskins, a free Finnish calculator website at https://laskins.fi/.
+
+The examples focus on the parts that are easy to get wrong in browser tools:
+
+- money rounding in integer cents
+- stacked percentage reductions
+- date-only weekday counting across daylight-saving changes
+- kitchen volume conversions with the arithmetic shown
+
+Each file is standalone and can be run with Node.js. The goal is clarity, not a framework.
