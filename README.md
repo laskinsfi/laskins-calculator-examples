@@ -8,5 +8,6 @@ The examples focus on the parts that are easy to get wrong in browser tools:
 - stacked percentage reductions
 - date-only weekday counting across daylight-saving changes
 - kitchen volume conversions with the arithmetic shown
+- monthly compound interest example in `examples/compound-interest.js`
 
 Each file is standalone and can be run with Node.js. The goal is clarity, not a framework.
