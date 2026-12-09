@@ -10,5 +10,6 @@ The examples focus on the parts that are easy to get wrong in browser tools:
 - kitchen volume conversions with the arithmetic shown
 - monthly compound interest example in `examples/compound-interest.js`
 - [Percentage change](examples/percentage-change.js) - percent change versus percentage points, checked with the [percentage calculator](https://laskins.fi/prosenttilaskuri/)
+- BMI example in `examples/bmi.js` - body mass index with height squared in metres, checked with the [BMI calculator](https://laskins.fi/bmi-laskin/)
 
 Each file is standalone and can be run with Node.js. The goal is clarity, not a framework.
