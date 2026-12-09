@@ -12,4 +12,8 @@ The examples focus on the parts that are easy to get wrong in browser tools:
 - [Percentage change](examples/percentage-change.js) - percent change versus percentage points, checked with the [percentage calculator](https://laskins.fi/prosenttilaskuri/)
 - BMI example in `examples/bmi.js` - body mass index with height squared in metres, checked with the [BMI calculator](https://laskins.fi/bmi-laskin/)
 
+## Age in completed years
+
+Subtracting birth years gives the wrong answer whenever this year's birthday is still ahead, and February 29 birthdays need a stated policy for non-leap years. This example compares calendar dates directly and counts a February 29 birthday on February 28 in non-leap years, matching [the Laskin age calculator](https://laskins.fi/ikalaskuri/).
+
 Each file is standalone and can be run with Node.js. The goal is clarity, not a framework.
