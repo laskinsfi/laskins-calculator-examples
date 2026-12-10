@@ -17,3 +17,8 @@ The examples focus on the parts that are easy to get wrong in browser tools:
 Subtracting birth years gives the wrong answer whenever this year's birthday is still ahead, and February 29 birthdays need a stated policy for non-leap years. This example compares calendar dates directly and counts a February 29 birthday on February 28 in non-leap years, matching [the Laskin age calculator](https://laskins.fi/ikalaskuri/).
 
 Each file is standalone and can be run with Node.js. The goal is clarity, not a framework.
+
+
+## MET calorie burn: gross versus net
+
+A MET value already contains one unit of resting energy, so the gross figure for a session is larger than what the activity itself added. For an 82 kg rider spending 38 minutes at 6.0 METs, the total comes to 311.6 kcal, of which 51.9 kcal is the resting share and 259.7 kcal is the added part. I maintain Laskin, and its [activity calorie calculator](https://laskins.fi/kalorinkulutus-laskuri/) applies the same gross and net split by activity, weight and duration.
