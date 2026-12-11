@@ -22,3 +22,7 @@ Each file is standalone and can be run with Node.js. The goal is clarity, not a 
 ## MET calorie burn: gross versus net
 
 A MET value already contains one unit of resting energy, so the gross figure for a session is larger than what the activity itself added. For an 82 kg rider spending 38 minutes at 6.0 METs, the total comes to 311.6 kcal, of which 51.9 kcal is the resting share and 259.7 kcal is the added part. I maintain Laskin, and its [activity calorie calculator](https://laskins.fi/kalorinkulutus-laskuri/) applies the same gross and net split by activity, weight and duration.
+
+## Unit price by drained weight
+
+`examples/unit-price.js` compares two cans of food in liquid. Priced by total weight, can B looks cheaper at 2.70 EUR/kg against 2.80 EUR/kg. Priced by drained weight, the part you actually eat, can A wins at 4.00 EUR/kg against 4.91 EUR/kg. The same comparison runs in the browser in the [unit price calculator](https://laskins.fi/paino-per-hinta-laskin/).
