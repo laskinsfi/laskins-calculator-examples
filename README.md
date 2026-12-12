@@ -26,3 +26,9 @@ A MET value already contains one unit of resting energy, so the gross figure for
 ## Unit price by drained weight
 
 `examples/unit-price.js` compares two cans of food in liquid. Priced by total weight, can B looks cheaper at 2.70 EUR/kg against 2.80 EUR/kg. Priced by drained weight, the part you actually eat, can A wins at 4.00 EUR/kg against 4.91 EUR/kg. The same comparison runs in the browser in the [unit price calculator](https://laskins.fi/paino-per-hinta-laskin/).
+
+## Percentage points versus percent
+
+The example in `examples/percent-points.js` separates two answers that are often swapped. A rate moving from 18 percent to 21 percent rises by 3 percentage points, and the relative rise is 16.67 percent because 3 divided by the starting 18 is 0.1667. The code returns both figures with labels, including the reverse move where 21 back to 18 is still 3 points but a 14.29 percent fall.
+
+Disclosure: these examples come from the Laskin project. The percentage tools at [Laskin](https://laskins.fi/prosenttilaskuri/) show the same distinction next to the result.
