@@ -32,3 +32,21 @@ A MET value already contains one unit of resting energy, so the gross figure for
 The example in `examples/percent-points.js` separates two answers that are often swapped. A rate moving from 18 percent to 21 percent rises by 3 percentage points, and the relative rise is 16.67 percent because 3 divided by the starting 18 is 0.1667. The code returns both figures with labels, including the reverse move where 21 back to 18 is still 3 points but a 14.29 percent fall.
 
 Disclosure: these examples come from the Laskin project. The percentage tools at [Laskin](https://laskins.fi/prosenttilaskuri/) show the same distinction next to the result.
+
+## Converting sauna temperatures in a few lines of Python
+
+A sauna thermometer speaks two languages in Finland. The dial shows Celsius, while a visiting friend may ask what 80 degrees means in Fahrenheit. The conversion is simple, but it is a good reminder that temperature scales do not share a zero point, so you cannot just multiply.
+
+```python
+def celsius_to_fahrenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+for temp in (-40, 0, 80, 100):
+    print(temp, celsius_to_fahrenheit(temp))
+# -40 -40.0
+# 0 32.0
+# 80 176.0
+# 100 212.0
+```
+
+The -40 line is my favourite test case, because both scales agree there. If a function gets that one wrong, the offset is usually missing. I work on [Laskin](https://laskins.fi/), a free Finnish calculator site, and small checked examples like this are how I sanity test the everyday conversions behind it.
