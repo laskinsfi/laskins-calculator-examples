@@ -50,3 +50,8 @@ for temp in (-40, 0, 80, 100):
 ```
 
 The -40 line is my favourite test case, because both scales agree there. If a function gets that one wrong, the offset is usually missing. I work on [Laskin](https://laskins.fi/), a free Finnish calculator site, and small checked examples like this are how I sanity test the everyday conversions behind it.
+
+
+## Fuel cost for a trip
+
+A station sign shows only the price per litre, but a trip also needs distance and consumption. For 260 kilometres at 6.8 litres per 100 kilometres, fuel used is 17.68 litres; at 1.79 euros per litre that is 31.65 euros. I build Laskin, and the fuel tool linked here is mine: [Laskin](https://laskins.fi/bensalaskuri/).
